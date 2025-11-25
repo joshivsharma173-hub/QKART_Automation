@@ -29,6 +29,7 @@ public class Home {
             WebElement logout_button = driver.findElement(By.className("MuiButton-text"));
             logout_button.click();
 
+            // SLEEP_STMT_10: Wait for Logout to complete
             // Wait for Logout to Complete
             Thread.sleep(3000);
 
@@ -40,6 +41,7 @@ public class Home {
     }
 
     /*
+<<<<<<< ours
      * Returns Boolean if searching for the given product name occurs without any errors
      */
     public Boolean searchForProduct(String product) {
@@ -54,6 +56,13 @@ public class Home {
 
             // Clear the contents of the search box and Enter the product name in the search
             // box
+=======
+     * Returns Boolean if searching for the given product name occurs without any
+     * errors
+     */
+    public Boolean searchForProduct(String product) {
+        try {
+>>>>>>> theirs
             return true;
         } catch (Exception e) {
             System.out.println("Error while searching for a product: " + e.getMessage());
@@ -65,6 +74,7 @@ public class Home {
      * Returns Array of Web Elements that are search results and return the same
      */
     public List<WebElement> getSearchResults() {
+<<<<<<< ours
         List<WebElement> searchResults = new ArrayList<WebElement>() {};
         try {
             // TODO: CRIO_TASK_MODULE_TEST_AUTOMATION - TEST CASE 03: MILESTONE 1
@@ -72,6 +82,11 @@ public class Home {
                     .findElements(By.xpath(".//div[@class='MuiCardContent-root css-1qw96cp']"));
             // Find all webelements corresponding to the card content section of each of
             // search results
+=======
+        List<WebElement> searchResults = new ArrayList<WebElement>() {
+        };
+        try {
+>>>>>>> theirs
             return searchResults;
         } catch (Exception e) {
             System.out.println("There were no search results: " + e.getMessage());
@@ -86,6 +101,7 @@ public class Home {
     public Boolean isNoResultFound() {
         Boolean status = false;
         try {
+<<<<<<< ours
             // TODO: CRIO_TASK_MODULE_TEST_AUTOMATION - TEST CASE 03: MILESTONE 1
             WebElement noResult =
                     driver.findElement(By.xpath("//h4[text()=' No products found ']"));
@@ -94,6 +110,9 @@ public class Home {
             return noResult.isDisplayed();
             // = true if the element is *displayed* else set status = false
             // return status;
+=======
+            return status;
+>>>>>>> theirs
         } catch (Exception e) {
             return status;
         }
@@ -103,6 +122,7 @@ public class Home {
      * Return Boolean if add product to cart is successful
      */
     public Boolean addProductToCart(String productName) {
+<<<<<<< ours
         List<WebElement> List1;
         List<WebElement> List2;
         try {
@@ -126,6 +146,12 @@ public class Home {
             /*
              * Iterate through each product on the page to find the WebElement corresponding to the
              * matching productName
+=======
+        try {
+            /*
+             * Iterate through each product on the page to find the WebElement corresponding
+             * to the matching productName
+>>>>>>> theirs
              * 
              * Click on the "ADD TO CART" button for that element
              * 
@@ -158,6 +184,7 @@ public class Home {
     }
 
     /*
+<<<<<<< ours
      * Return Boolean denoting the status of change quantity of product in cart operation
      */
     public Boolean changeProductQuantityinCart(String productName, int quantity) {
@@ -200,13 +227,25 @@ public class Home {
             // here we need to remove the item completely from the cart)
             return false;}
         catch (Exception e) {
+=======
+     * Return Boolean denoting the status of change quantity of product in cart
+     * operation
+     */
+    public Boolean changeProductQuantityinCart(String productName, int quantity) {
+        try {
+
+
+
+
+            return false;
+        } catch (Exception e) {
+>>>>>>> theirs
             if (quantity == 0)
                 return true;
             System.out.println("exception occurred when updating cart: " + e.getMessage());
             return false;
         }
     }
-
 
     /*
      * Return Boolean denoting if the cart contains items as expected
@@ -216,10 +255,17 @@ public class Home {
             WebElement cartParent = driver.findElement(By.className("cart"));
             List<WebElement> cartContents = cartParent.findElements(By.className("css-zgtx0t"));
 
+<<<<<<< ours
             ArrayList<String> actualCartContents = new ArrayList<String>() {};
             for (WebElement cartItem : cartContents) {
                 actualCartContents.add(
                         cartItem.findElement(By.className("css-1gjj37g")).getText().split("\n")[0]);
+=======
+            ArrayList<String> actualCartContents = new ArrayList<String>() {
+            };
+            for (WebElement cartItem : cartContents) {
+                actualCartContents.add(cartItem.findElement(By.className("css-1gjj37g")).getText().split("\n")[0]);
+>>>>>>> theirs
             }
 
             for (String expected : expectedCartContents) {
