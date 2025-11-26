@@ -27,7 +27,6 @@ public class Checkout {
      */
     public Boolean addNewAddress(String addresString) {
         try {
-<<<<<<< ours
             // TODO: CRIO_TASK_MODULE_TEST_AUTOMATION - TEST CASE 05: MILESTONE 4
             /*
              * Click on the "Add new address" button, enter the addressString in the address text
@@ -43,14 +42,14 @@ public class Checkout {
             enterAddress.sendKeys(addresString);
             WebElement addButton = driver.findElement(By.xpath("//button[text()='Add']"));
             addButton.click();
-            Thread.sleep(3000);
+            // Thread.sleep(3000);
 
-=======
-            /*
-             * Click on the "Add new address" button, enter the addressString in the address
-             * text box and click on the "ADD" button to save the address
-             */
->>>>>>> theirs
+            WebDriverWait wait = new WebDriverWait(driver, 3);
+            wait.until(ExpectedConditions.presenceOfElementLocated(By
+            .xpath("//div[@class='address-item not-selected MuiBox-root css-0']/div[1]/p")));
+
+
+
             return false;
         } catch (Exception e) {
             System.out.println("Exception occurred while entering address: " + e.getMessage());
@@ -64,7 +63,6 @@ public class Checkout {
      */
     public Boolean selectAddress(String addressToSelect) {
         try {
-<<<<<<< ours
             // TODO: CRIO_TASK_MODULE_TEST_AUTOMATION - TEST CASE 05: MILESTONE 4
             /*
              * Iterate through all the address boxes to find the address box with matching text,
@@ -93,16 +91,6 @@ public class Checkout {
         } catch (Exception e) {
             System.out.println(
                     "Exception Occurred while selecting the given address: " + e.getMessage());
-=======
-            /*
-             * Iterate through all the address boxes to find the address box with matching
-             * text, addressToSelect and click on it
-             */
-            System.out.println("Unable to find the given address");
-            return false;
-        } catch (Exception e) {
-            System.out.println("Exception Occurred while selecting the given address: " + e.getMessage());
->>>>>>> theirs
             return false;
         }
 
@@ -130,7 +118,6 @@ public class Checkout {
      */
     public Boolean verifyInsufficientBalanceMessage() {
         try {
-<<<<<<< ours
             // TODO: CRIO_TASK_MODULE_TEST_AUTOMATION - TEST CASE 07: MILESTONE 6
             WebElement mess = driver.findElement(By.xpath("//div[@id='notistack-snackbar']"));
             String text = mess.getText();
@@ -141,11 +128,6 @@ public class Checkout {
         } catch (Exception e) {
             System.out.println(
                     "Exception while verifying insufficient balance message: " + e.getMessage());
-=======
-            return false;
-        } catch (Exception e) {
-            System.out.println("Exception while verifying insufficient balance message: " + e.getMessage());
->>>>>>> theirs
             return false;
         }
     }

@@ -61,8 +61,17 @@ public class Register {
 
         // Click the register now button
         register_now_button.click();
+
+        // WebElement regPopUp = driver.findElement(By.xpath("//div[text()='Registered Successfully']"));
         // Wait for registration to complete
-        Thread.sleep(3000);
+        // Thread.sleep(3000);
+
+        WebDriverWait wdWait = new WebDriverWait(driver, 5);
+        if(makeUsernameDynamic){
+        wdWait.until(ExpectedConditions.urlContains("/login"));
+        } else{
+            wdWait.until(ExpectedConditions.presenceOfElementLocated(By.xpath("//div[text()='Username already exists']")));
+        }
 
         // SLEEP_STMT_06: Wait for new user to get created in the backend
 
