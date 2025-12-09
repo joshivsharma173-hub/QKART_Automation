@@ -178,7 +178,7 @@ public class QkartSanityV2 {
 
         // Search for product
         status = homePage.searchForProduct("Gesundheit");
-        if (status) {
+        if (!status) {
             logStatus("TestCase 3", "Test Case Failure. Invalid keyword returned results", "FAIL");
             return false;
         }
@@ -312,6 +312,8 @@ public class QkartSanityV2 {
         checkoutPage.selectAddress("Addr line 1 addr Line 2 addr line 3");
 
         // Place the order
+        Thread.sleep(2000);
+
         checkoutPage.placeOrder();
 
         WebDriverWait wait = new WebDriverWait(driver, 30);
@@ -734,7 +736,7 @@ public class QkartSanityV2 {
                 passedTests += 1;
             }
 
-            System.out.println("");
+            // System.out.println("");
 
             // Execute Test Case 3
             totalTests += 1;
