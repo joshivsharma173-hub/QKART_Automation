@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TestCase Suite on e-commerce application">
+   <listeners>
+      <listener class-name="QKART_TESTNG.ListenerClass"></listener>
+   </listeners>
+      <parameter name="username" value="testUser" />
+      <parameter name="password" value="abc@123" />
+   <test name="TestCase execution on Chrome Browser">
+      <groups>
+         <run> 
+            <include name="Regression_Test"/>
+            <include name ="Sanity_test"/>
+         </run>
+      </groups>
+      <parameter name="T3_P1" value="YONEX" />
+      <parameter name="T5_P1" value="YONEX Smash Badminton Racquet" />
+      <parameter name="T5_P2" value="Tan Leatherette Weekender Duffle" />
+      <parameter name="TC5_AddressDetails" value="Addr line 1 addr Line 2 addr line 3" />
+      <parameter name="T6_P1" value="Xtend Smart Watch" />
+      <parameter name="T6_P2" value="Yarine Floor Lamp" />
+      <parameter name="T7_P1" value="Stylecon 9 Seater RHS Sofa Set " />
+      <parameter name="T7_N" value="10" />
+         <classes>
+            <class name="QKART_TESTNG.QKART_Tests" > 
+            </class>
+         </classes>
+   </test>
+</suite>

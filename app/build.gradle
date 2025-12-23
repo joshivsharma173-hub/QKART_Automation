@@ -28,7 +28,8 @@ dependencies {
 }
 
 // Additional config for Crio workspace
-buildDir = '/tmp/external_build'
+    buildDir = '/tmp/external_build'
+    // buildDir ='app/src/test/java/QKART_TESTNG/Reports/'
 
 task gitConfig(type:Exec) {
     // This is ensures correct merge driver (Along with the zalenium run setup)
@@ -44,7 +45,8 @@ test.dependsOn gitConfig, runZalenium
 
 test {
     useTestNG() {
-        useDefaultListeners = true
+        useDefaultListeners = true 
+        suites "src/test/java/QKART_TESTNG/TestNG.xml"
     }
 
     afterSuite { desc, result ->

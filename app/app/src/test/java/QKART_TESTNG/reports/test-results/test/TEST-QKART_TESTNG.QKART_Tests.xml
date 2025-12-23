@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="QKART_TESTNG.QKART_Tests" tests="11" skipped="0" failures="0" errors="0" timestamp="2025-12-23T04:20:28" hostname="joshivsharma173" time="200.69">
+  <properties/>
+  <testcase name="TestCase01" classname="QKART_TESTNG.QKART_Tests" time="8.226"/>
+  <testcase name="TestCase02" classname="QKART_TESTNG.QKART_Tests" time="33.914"/>
+  <testcase name="TestCase03" classname="QKART_TESTNG.QKART_Tests" time="7.789"/>
+  <testcase name="TestCase04" classname="QKART_TESTNG.QKART_Tests" time="18.802"/>
+  <testcase name="TestCase05" classname="QKART_TESTNG.QKART_Tests" time="23.757"/>
+  <testcase name="TestCase06" classname="QKART_TESTNG.QKART_Tests" time="23.352"/>
+  <testcase name="TestCase07" classname="QKART_TESTNG.QKART_Tests" time="35.234"/>
+  <testcase name="TestCase08" classname="QKART_TESTNG.QKART_Tests" time="12.634"/>
+  <testcase name="TestCase09" classname="QKART_TESTNG.QKART_Tests" time="8.619"/>
+  <testcase name="TestCase10" classname="QKART_TESTNG.QKART_Tests" time="2.576"/>
+  <testcase name="TestCase11" classname="QKART_TESTNG.QKART_Tests" time="25.772"/>
+  <system-out><![CDATA[2025-12-23T09:50:28.654940 |  Start TestCase  |  Test Case 1: Verify User Registration | DONE
+2025-12-23T09:50:36.880182 |  Start Testcase  |  Test Case 2: Verify User Registration with an existing username  | DONE
+2025-12-23T09:50:38.702755 |  Test Step  |  User Registration :  | PASS
+2025-12-23T09:51:10.792777 |  End TestCase  |  Test Case 2: Verify user Registration :  | PASS
+2025-12-23T09:51:10.794803 |  TestCase 3  |  Start test case : Verify functionality of search box  | DONE
+2025-12-23T09:51:15.048615 |  Step Success  |  Successfully validated the search results  | PASS
+2025-12-23T09:51:18.582632 |  Step Success  |  Successfully validated that no products found message is displayed | PASS
+2025-12-23T09:51:18.582878 |  TestCase 3  |  Test Case PASS. Verified that no search results were found for the given text | PASS
+2025-12-23T09:51:18.584405 |  TestCase 4  |  Start test case : Verify the presence of size Chart | DONE
+2025-12-23T09:51:22.953527 |  Step Success  |  Successfully validated presence of Size Chart Link | PASS
+2025-12-23T09:51:23.142680 |  Step Success  |  Validated presence of drop down | PASS
+2025-12-23T09:51:30.134761 |  Step Success  |  Successfully validated presence of Size Chart Link | PASS
+2025-12-23T09:51:30.307189 |  Step Success  |  Validated presence of drop down | PASS
+2025-12-23T09:51:37.388241 |  Start TestCase  |  Test Case 5: Verify Happy Flow of buying products | DONE
+2025-12-23T09:52:01.142967 |  End TestCase  |  Test Case 5: Happy Flow Test Completed :  | PASS
+2025-12-23T09:52:01.146157 |  Start TestCase  |  Test Case 6: Verify that cart can be edited | DONE
+2025-12-23T09:52:24.497413 |  End TestCase  |  Test Case 6: Verify that cart can be edited:  | PASS
+2025-12-23T09:52:24.498994 |  Start TestCase  |  Test Case 7: Verify that insufficient balance error is thrown when the wallet balance is not enough | DONE
+2025-12-23T09:52:59.732229 |  End TestCase  |  Test Case 7: Verify that insufficient balance error is thrown when the wallet balance is not enough:  | PASS
+2025-12-23T09:52:59.944781 |  Start TestCase  |  Test Case 8: Verify User Registration | DONE
+2025-12-23T09:53:10.948908 |  Test Step  |  Verify the contents of the cart | PASS
+2025-12-23T09:53:11.630761 |  Test Step  |  Multitab Scenario | PASS
+2025-12-23T09:53:12.368697 |  Start TestCase  |  Test Case 09: Verify that the Privacy Policy, About Us are displayed correctly  | DONE
+2025-12-23T09:53:20.690254 |  End TestCase  |  Test Case 9: Verify that the Privacy Policy, About Us are displayed correctly  | PASS
+2025-12-23T09:53:20.988496 |  Start TestCase  |  Test Case 10: Verify that contact us option is working correctly  | DONE
+2025-12-23T09:53:23.323778 |  End TestCase  |  Test Case 10: Verify that contact us option is working correctly  | PASS
+2025-12-23T09:53:23.565682 |  Start TestCase  |  Test Case 11: Ensure that the links on the QKART advertisement are clickable | DONE
+2025-12-23T09:53:41.182090 |  Step   |  Verify that 3 Advertisements are available | PASS
+2025-12-23T09:53:41.435611 |  Step   |  Verify that Advertisement 1 is clickable  | PASS
+2025-12-23T09:53:49.336085 |  Step   |  Verify that Advertisement 2 is clickable  | PASS
+2025-12-23T09:53:49.336330 |  End TestCase  |  Test Case 11:  Ensure that the links on the QKART advertisement are clickable | PASS
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -52,8 +52,14 @@ public class Home {
             searchBox.sendKeys(product);
 
             WebDriverWait wait = new WebDriverWait(driver, 30);
-            wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(By.xpath(String
-                    .format("//div[@class='MuiCardContent-root css-1qw96cp'][1]/p[contains(text(),'%s')]", product))));
+            wait.until(ExpectedConditions.or(
+                    ExpectedConditions.presenceOfElementLocated(
+                            By.xpath("//h4[text()=' No products found ']")),
+
+                    ExpectedConditions.presenceOfElementLocated(
+                            By.xpath(".//div[@class='MuiCardContent-root css-1qw96cp']"))));
+            // wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(By.xpath(String
+            //         .format("//div[@class='MuiCardContent-root css-1qw96cp'][1]/p[contains(text(),'%s')]", product))));
             Thread.sleep(3000);
             return true;
         } catch (Exception e) {
@@ -71,7 +77,9 @@ public class Home {
         try {
             // Find all webelements corresponding to the card content section of each of
             // search results
-            searchResults = driver.findElementsByClassName("css-1qw96cp");
+            // searchResults = driver.findElementsByClassName("css-1qw96cp");
+            searchResults = driver.findElements(By.className("css-1qw96cp"));
+
             return searchResults;
         } catch (Exception e) {
             System.out.println("There were no search results: " + e.getMessage());
